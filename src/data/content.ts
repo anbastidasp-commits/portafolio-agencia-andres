@@ -2,7 +2,7 @@
  * CONTENIDO DEL PORTAFOLIO — andres®
  * ------------------------------------------------------------------
  * Edita ÚNICAMENTE este archivo para personalizar textos, servicios,
- * proyectos, métricas, testimonios y datos de contacto.
+ * proyectos, métricas y datos de contacto.
  * Los valores marcados como (placeholder) son seguros de cambiar.
  */
 
@@ -25,12 +25,12 @@ export const hero = {
   titleItalic: 'con intención',
   /** Statement arriba a la derecha. */
   statement:
-    'Creo y rediseño landing pages, webs completas, CRMs y automatizaciones con foco, claridad y compromiso total. Calidad de agencia, un único responsable dedicado.',
+    'Creo y rediseño landing pages y webs completas con foco, claridad y compromiso total. Calidad de agencia, un único responsable dedicado.',
   contactLabel: 'Hablemos',
   /** Lista "Lo que hago" del hero. */
-  doList: ['Landing Pages', 'Webs Completas', 'CRM Básicos', 'Automatizaciones'],
+  doList: ['Landing Pages', 'Webs Completas'],
   /** Palabras que ciclan en el showcase tipográfico. */
-  cyclingWords: ['landings.', 'webs', 'CRMs', 'flujos'],
+  cyclingWords: ['landings.', 'webs.'],
   featuredLabel: 'Destacado',
   featuredIndex: '01',
 }
@@ -38,8 +38,6 @@ export const hero = {
 export const marqueeWords = [
   'Landing Pages',
   'Webs Completas',
-  'CRM Básicos',
-  'Automatizaciones',
   'Diseño Premium',
   'Compromiso Total',
 ]
@@ -51,7 +49,7 @@ export type Service = {
   tags: string[]
 }
 
-/** Los 4 servicios reales (reemplazan a los del template). */
+/** Servicios ofrecidos. */
 export const services: Service[] = [
   {
     index: '01',
@@ -66,20 +64,6 @@ export const services: Service[] = [
     description:
       'Sitios multipágina corporativos y de producto: rápidos, responsivos y optimizados para buscadores. Diseño limpio que transmite confianza desde el primer scroll.',
     tags: ['Multipágina', 'Responsive', 'SEO'],
-  },
-  {
-    index: '03',
-    title: 'CRM Básicos',
-    description:
-      'Un CRM adaptado a tu proceso de ventas: contactos, pipeline y seguimiento. Lo justo y necesario, sin pagar de más por funciones que no usas.',
-    tags: ['Pipeline', 'Notion / Airtable', 'Seguimiento'],
-  },
-  {
-    index: '04',
-    title: 'Automatizaciones',
-    description:
-      'Conecto tus herramientas y elimino tareas repetitivas con flujos automáticos: formularios, emails, notificaciones y sincronización de datos.',
-    tags: ['Make / Zapier', 'Webhooks', 'No-code'],
   },
 ]
 
@@ -234,9 +218,9 @@ export const highlights: Highlight[] = [
   },
   {
     eyebrow: 'Plazos',
-    title: 'Entrega en 2–4 semanas',
+    title: 'Entrega en 3–5 días',
     description:
-      'Landings y webs listas en pocas semanas, con un plazo claro cerrado desde el inicio y entregas visibles en cada etapa del proyecto.',
+      'Landings y webs listas en pocos días, con un plazo claro cerrado desde el inicio y entregas visibles en cada etapa del proyecto.',
   },
   {
     eyebrow: 'Foco',
@@ -279,32 +263,12 @@ export const partner = {
   ] as PartnerRole[],
 }
 
-export type Testimonial = {
-  quote: string
-  name: string
-  /** Empresa / cargo (línea muted bajo el nombre). */
-  company: string
-}
-
-/** Testimonios — VACÍOS a propósito (aún sin clientes). Se conserva la estructura
- *  de la sección: cada entrada vacía renderiza una tarjeta placeholder (esqueleto)
- *  en Testimonials.tsx. Al tener citas reales, rellena quote/name/company y las
- *  tarjetas se muestran automáticamente con su contenido. */
-export const testimonials: Testimonial[] = [
-  { quote: '', name: '', company: '' },
-  { quote: '', name: '', company: '' },
-  { quote: '', name: '', company: '' },
-  { quote: '', name: '', company: '' },
-  { quote: '', name: '', company: '' },
-  { quote: '', name: '', company: '' },
-]
-
 export type Faq = { q: string; a: string }
 
 export const faqs: Faq[] = [
   {
     q: '¿Cuánto tarda un proyecto típico?',
-    a: 'La mayoría de landings y webs toman entre 2 y 4 semanas. Siempre te doy un plazo claro por adelantado.',
+    a: 'La mayoría de landings y webs se entregan en 3 a 5 días. Siempre te doy un plazo claro por adelantado.',
   },
   {
     q: '¿Ofreces soporte después del lanzamiento?',

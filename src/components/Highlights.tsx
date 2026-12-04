@@ -12,7 +12,7 @@ import why4 from '../assets/highlights/why-4.webp'
 const images = [why1, why2, why3, why4]
 
 /**
- * "Por qué yo" — intro a (casi) pantalla completa + filas imagen/texto
+ * "Por qué yo" — encabezado de sección + filas imagen/texto
  * ALTERNADAS (estilo "Experiences designed for living"): eyebrow + título
  * serif + descripción + CTA, con la imagen cambiando de lado en cada fila.
  * El reveal al entrar en viewport lo aporta <Reveal/>.
@@ -32,23 +32,25 @@ export default function Highlights() {
         <path d="M-40 900 C 280 760, 420 1080, 680 1000 S 1020 760, 1260 960" stroke="#C9BEB0" strokeWidth="1.2" />
       </svg>
 
-      {/* ── Intro a (casi) pantalla completa ── */}
-      <div className="relative mx-auto flex min-h-[70vh] max-w-7xl flex-col justify-center px-5 py-24 sm:px-8">
-        <Reveal>
-          <SectionLabel>Por qué yo</SectionLabel>
-        </Reveal>
-        <h2
-          className="mt-8 font-display font-bold leading-[0.9] tracking-tightest text-steel-100"
-          style={{ fontSize: 'clamp(72px, 13vw, 220px)' }}
-        >
-          <TextAppear text={highlightsIntro.title} delay={0.05} />{' '}
-          <TextAppear
-            text={highlightsIntro.titleItalic}
-            delay={0.2}
-            className="serif-accent font-bold text-wine-300"
-          />
-        </h2>
-        <p className="mt-8 max-w-2xl text-xl leading-relaxed text-steel-300 sm:text-2xl">
+      {/* ── Encabezado: misma retícula y escala que el resto de secciones ── */}
+      <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-32 lg:grid-cols-12 lg:items-end">
+        <div className="lg:col-span-8">
+          <Reveal>
+            <SectionLabel>Por qué yo</SectionLabel>
+          </Reveal>
+          <h2
+            className="mt-6 font-display font-bold leading-[0.95] tracking-tightest text-steel-100"
+            style={{ fontSize: 'clamp(48px, 7.5vw, 120px)' }}
+          >
+            <TextAppear text={highlightsIntro.title} delay={0.05} />{' '}
+            <TextAppear
+              text={highlightsIntro.titleItalic}
+              delay={0.2}
+              className="serif-accent font-normal text-wine-300"
+            />
+          </h2>
+        </div>
+        <p className="text-xl leading-relaxed text-steel-300 sm:text-2xl lg:col-span-4">
           <TextAppear text={highlightsIntro.description} mode="fade" delay={0.1} stagger={0.012} />
         </p>
       </div>

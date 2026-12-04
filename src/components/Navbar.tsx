@@ -1,14 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
-import { ArrowUpRight, Instagram, Linkedin, Github, Dribbble } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { brand, nav } from '../data/content'
-
-const socials = [
-  { Icon: Instagram, href: 'https://instagram.com/', label: 'Instagram' },
-  { Icon: Linkedin, href: 'https://www.linkedin.com/', label: 'LinkedIn' },
-  { Icon: Dribbble, href: 'https://dribbble.com/', label: 'Dribbble' },
-  { Icon: Github, href: 'https://github.com/', label: 'GitHub' },
-]
 
 const W = ['#C0392B', '#D24E3E', '#E07A6C'] // carmesí (definitiva)
 const C = '#F5F2EB' // crema
@@ -253,7 +246,7 @@ export default function Navbar() {
               ))}
             </ul>
 
-            {/* Pie del menú: CTA + disponibilidad + redes */}
+            {/* Pie del menú: CTA + disponibilidad */}
             <div className="kmenu-foot flex flex-col gap-6 border-t border-cream/15 pt-7">
               <a
                 href="#contacto"
@@ -264,26 +257,9 @@ export default function Navbar() {
                 Hablemos
                 <ArrowUpRight className="h-4 w-4 transition-transform duration-300 ease-out-expo group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
-              <div className="flex flex-wrap items-center justify-between gap-4">
-                <span className="font-mono text-xs uppercase tracking-[0.2em] text-cream/70">
-                  {brand.availability}
-                </span>
-                <div className="flex gap-2">
-                  {socials.map(({ Icon, href, label }) => (
-                    <a
-                      key={label}
-                      href={href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={label}
-                      data-cursor
-                      className="grid h-9 w-9 place-items-center rounded-full border border-cream/15 text-cream/80 transition-colors duration-300 hover:border-wine-400/60 hover:bg-wine-500/20 hover:text-cream"
-                    >
-                      <Icon className="h-4 w-4" />
-                    </a>
-                  ))}
-                </div>
-              </div>
+              <span className="font-mono text-xs uppercase tracking-[0.2em] text-cream/70">
+                {brand.availability}
+              </span>
             </div>
           </div>
         </nav>

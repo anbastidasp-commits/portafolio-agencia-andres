@@ -6,17 +6,14 @@ import {
   useTransform,
   useReducedMotion,
 } from 'framer-motion'
-import { ChevronDown, Instagram, Linkedin, Github, Dribbble, ArrowUpRight } from 'lucide-react'
+import { ChevronDown, Github, ArrowUpRight } from 'lucide-react'
 import { hero, brand } from '../data/content'
 import { LOW_POWER } from '../lib/device'
 import HeroBackground from './HeroBackground'
 import CyclingWord from './CyclingWord'
 
 const socials = [
-  { Icon: Instagram, href: 'https://instagram.com/', label: 'Instagram' },
-  { Icon: Linkedin, href: 'https://www.linkedin.com/', label: 'LinkedIn' },
-  { Icon: Dribbble, href: 'https://dribbble.com/', label: 'Dribbble' },
-  { Icon: Github, href: 'https://github.com/', label: 'GitHub' },
+  { Icon: Github, href: 'https://github.com/anbastidasp-commits', label: 'GitHub' },
 ]
 
 const ease = [0.16, 1, 0.3, 1] as const

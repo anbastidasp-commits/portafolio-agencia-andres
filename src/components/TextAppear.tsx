@@ -35,7 +35,7 @@ export default function TextAppear({
   const child: Variants =
     mode === 'mask'
       ? {
-          hidden: { y: '115%' },
+          hidden: { y: '150%' },
           visible: (i: number) => ({
             y: '0%',
             transition: { duration: 0.85, delay: delay + i * stagger, ease },
@@ -62,8 +62,10 @@ export default function TextAppear({
       {words.map((word, i) => (
         <span
           key={i}
-          style={{ marginRight: i < words.length - 1 ? '0.25em' : undefined }}
-          className={`inline-block ${mode === 'mask' ? 'overflow-hidden align-bottom pb-[0.1em] -mb-[0.1em]' : ''}`}
+          style={{
+            marginRight: `${(i < words.length - 1 ? 0.25 : 0) - (mode === 'mask' ? 0.16 : 0)}em`,
+          }}
+          className={`inline-block ${mode === 'mask' ? 'overflow-hidden align-bottom px-[0.16em] -ml-[0.16em] pt-[0.14em] -mt-[0.14em] pb-[0.26em] -mb-[0.26em]' : ''}`}
         >
           <motion.span custom={i} variants={child} className="inline-block will-change-transform">
             {word}

@@ -2,17 +2,17 @@ import { process } from '../data/content'
 import Reveal from './Reveal'
 import SectionLabel from './SectionLabel'
 import TextAppear from './TextAppear'
-import procStudio from '../assets/process/proc-studio.jpg'
-import procDark from '../assets/process/proc-dark.jpg'
-import procArch from '../assets/process/proc-arch.jpg'
-import procCode from '../assets/process/proc-code.jpg'
-import procPortrait from '../assets/process/proc-portrait.jpg'
+import procReunion from '../assets/process/proc-reunion.webp'
+import stepDescubrir from '../assets/process/step-descubrir.webp'
+import stepDisenar from '../assets/process/step-disenar.webp'
+import stepDesarrollar from '../assets/process/step-desarrollar.webp'
+import stepLanzar from '../assets/process/step-lanzar.webp'
 
 const VIDEO_SRC =
   'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260418_080021_d598092b-c4c2-4e53-8e46-94cf9064cd50.mp4'
 
-// Frames del proceso (importados => el bundler los incrusta en el build single-file)
-const stepImages = [procStudio, procDark, procArch, procCode]
+// Una foto por etapa (Wikimedia Commons, CC0). Mismo orden que process.steps.
+const stepImages = [stepDescubrir, stepDisenar, stepDesarrollar, stepLanzar]
 
 export default function Process() {
   return (
@@ -49,7 +49,7 @@ export default function Process() {
           <Reveal className="lg:col-span-5 lg:row-span-2">
             <figure className="group relative h-full min-h-[440px] overflow-hidden rounded-3xl ring-1 ring-inset ring-cream/10 lg:min-h-[660px]">
               <img
-                src={procPortrait}
+                src={procReunion}
                 alt="Sesión de descubrimiento con un cliente"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.04]"

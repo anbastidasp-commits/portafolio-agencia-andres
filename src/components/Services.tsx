@@ -35,7 +35,7 @@ export default function Services() {
   return (
     <section id="servicios" className="relative border-t border-steel-700 py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        {/* Encabezado: eyebrow + título gigante "Servicios.(4)" */}
+        {/* Encabezado: eyebrow + título gigante "Servicios." + contador */}
         <div className="flex flex-col gap-8">
           <Reveal>
             <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-steel-300">
@@ -49,7 +49,7 @@ export default function Services() {
           >
             <TextAppear text="Servicios" delay={0.05} />
             <span className="text-wine">.</span>
-            <sup className="ml-2 align-super font-display text-[0.22em] font-medium text-steel-500">
+            <sup className="ml-2 align-super font-display text-[0.22em] font-medium tracking-normal text-steel-500">
               ({services.length})
             </sup>
           </h2>
@@ -125,7 +125,7 @@ export default function Services() {
                       <div className="grid grid-cols-1 gap-8 pb-9 sm:grid-cols-[auto_1fr] lg:grid-cols-[auto_1fr_auto] lg:items-start">
                         {/* Miniaturas */}
                         <div className="flex gap-3">
-                          {[thumbs[i], thumbs[(i + 1) % thumbs.length]].map((src, k) => (
+                          {thumbs.slice(i * 2, i * 2 + 2).map((src, k) => (
                             <div
                               key={k}
                               className="h-16 w-16 overflow-hidden rounded-2xl ring-1 ring-inset ring-cream/10"

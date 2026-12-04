@@ -1,6 +1,5 @@
 import { useRef, type SVGProps } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Mail, Twitter, Linkedin, Instagram } from 'lucide-react'
 import { contact, brand } from '../data/content'
 import { SplineScene } from './ui/splite'
 import TextAppear from './TextAppear'
@@ -23,13 +22,6 @@ function WhatsappIcon(props: SVGProps<SVGSVGElement>) {
     </svg>
   )
 }
-
-const socials = [
-  { Icon: Mail, href: `mailto:${contact.email}`, label: 'Email' },
-  { Icon: Twitter, href: 'https://twitter.com/', label: 'X' },
-  { Icon: Linkedin, href: 'https://www.linkedin.com/', label: 'LinkedIn' },
-  { Icon: Instagram, href: 'https://instagram.com/', label: 'Instagram' },
-]
 
 export default function Contact() {
   const wa = `https://wa.me/${contact.whatsapp.number}?text=${encodeURIComponent(
@@ -123,7 +115,7 @@ export default function Contact() {
         </motion.div>
       </motion.div>
 
-      {/* ── Pie: © + redes (parte de la pantalla de cierre) ── */}
+      {/* ── Pie: © (parte de la pantalla de cierre) ── */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -134,21 +126,6 @@ export default function Contact() {
         <span className="rounded-full border border-cream/15 px-4 py-2 font-mono text-xs text-steel-300">
           © {brand.logo}, {brand.year}
         </span>
-        <div className="flex gap-2">
-          {socials.map(({ Icon, href, label }) => (
-            <a
-              key={label}
-              href={href}
-              target={href.startsWith('http') ? '_blank' : undefined}
-              rel="noreferrer"
-              aria-label={label}
-              data-cursor
-              className="grid h-10 w-10 place-items-center rounded-full border border-cream/15 text-steel-300 transition-colors duration-300 hover:border-[#25D366]/50 hover:bg-cream/5 hover:text-cream"
-            >
-              <Icon className="h-4 w-4" />
-            </a>
-          ))}
-        </div>
       </motion.div>
     </section>
   )

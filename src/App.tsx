@@ -11,7 +11,6 @@ import Work from './components/Work'
 import Process from './components/Process'
 import Highlights from './components/Highlights'
 import Partner from './components/Partner'
-import Testimonials from './components/Testimonials'
 import FAQ from './components/FAQ'
 import Contact from './components/Contact'
 import ScrollCurtain from './components/ScrollCurtain'
@@ -58,8 +57,6 @@ export default function App() {
         <ScrollCurtain background="#171210">
           <Partner />
         </ScrollCurtain>
-        {/* Testimonials se excluye de la cortina: usa sticky (igual que Work) */}
-        <Testimonials />
         <ScrollCurtain background="#171210">
           <FAQ />
         </ScrollCurtain>

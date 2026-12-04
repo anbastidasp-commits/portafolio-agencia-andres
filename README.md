@@ -29,17 +29,16 @@ src/data/content.ts
 Cambia ahí marca, copy y datos. Los valores marcados `(placeholder)` están listos para reemplazar:
 - `projects` → tus 3 mejores casos (título, descripción, tags, badge).
 - `about.metrics` → tus números reales (proyectos, años, clientes).
-- `testimonials` → citas reales de clientes.
 - `highlights` → resultados/compromisos (reemplaza la sección de premios).
 
 ## Secciones
-Hero (blob cromado) · Marquee · Servicios (4) · Sobre mí (highlight + contadores) ·
+Hero (blob cromado) · Marquee · Servicios (2) · Sobre mí (highlight + contadores) ·
 Proyectos (cards apiladas) · Proceso · Resultados (filas con foco) · Con quién trabajas ·
-Testimonios (parallax) · FAQ · Contacto · Footer (wordmark gigante).
+FAQ · Contacto · Footer (wordmark gigante).
 
 ## Animaciones incluidas
 Reveal on-scroll, text-fill highlight, count-up, blob 3D + parallax, palabra cíclica,
-cards apiladas, filas que se iluminan, marquee infinito, parallax de testimonios,
+cards apiladas, filas que se iluminan, marquee infinito, 
 acordeón FAQ, underline en inputs, nav sticky con blur, scroll suave (Lenis).
 Todo respeta `prefers-reduced-motion`.
 
