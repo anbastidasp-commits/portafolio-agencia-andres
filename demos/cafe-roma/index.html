@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Roma — Espresso, cornetti y pasta todo el día</title>
+  <meta name="description" content="Café Roma: espresso de barra, cornetti recién horneados y pasta fresca de la mañana a la noche. Abierto todos los días de 7:00 a 20:00." />
+  <meta name="theme-color" content="#6A1B2A" />
+  <meta property="og:title" content="Café Roma — Buongiorno, sempre." />
+  <meta property="og:description" content="Espresso de barra, cornetti y pasta fresca todo el día." />
+  <meta property="og:image" content="assets/img/hero.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236A1B2A'/%3E%3Cpath fill-rule='evenodd' fill='%23F2E9DC' d='M50 14a36 36 0 1 1 0 72a36 36 0 1 1 0-72ZM37 86V60a13 13 0 0 1 26 0v26Z'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/img/hero.webp" as="image" />
+  <link rel="stylesheet" href="assets/vendor/lenis.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- SVG reutilizable: la "O" de ROMA es un arco romano dentro de un disco -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="o-arch" viewBox="0 0 100 100">
+        <mask id="o-arch-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+          <rect width="100" height="100" fill="#fff" />
+          <path d="M33 101V62a17 17 0 0 1 34 0v39Z" fill="#000" />
+          <rect x="10" y="36" width="80" height="5" fill="#000" />
+        </mask>
+        <circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#o-arch-mask)" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__o"><use href="#o-arch" /></svg>
+      <p class="preloader__word"><span>Buongiorno</span></p>
+    </div>
+    <div class="preloader__count"><span class="js-count">00</span></div>
+    <p class="preloader__foot">Café Roma &nbsp;◆&nbsp; Espresso &amp; cucina</p>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Café Roma, inicio">
+      <span class="logo__small">Café</span>
+      <span class="wordmark">R<svg class="wordmark__o"><use href="#o-arch" /></svg>MA</span>
+    </a>
+    <nav class="nav__pill" aria-label="Principal">
+      <a href="#menu" class="nav__link"><span data-text="Menú">Menú</span></a>
+      <a href="#nosotros" class="nav__link"><span data-text="Nosotros">Nosotros</span></a>
+      <a href="#visita" class="nav__link"><span data-text="Visítanos">Visítanos</span></a>
+    </nav>
+    <a href="#" class="btn btn--cream nav__cta js-maps" target="_blank" rel="noopener">
+      <span class="btn__label" data-text="Cómo llegar">Cómo llegar</span>
+      <svg class="btn__arrow" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" /></svg>
+    </a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Café Roma">
+      <div class="hero__media">
+        <img class="hero__img" src="assets/img/hero.webp" alt="Barista sirviendo leche texturizada sobre un cappuccino" fetchpriority="high" />
+        <div class="hero__shade"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__hello"><span class="line"><span>Buongiorno,</span></span></p>
+        <h1 class="hero__title" aria-label="Sempre">
+          <span class="line"><span class="split">SEMPRE</span></span>
+        </h1>
+        <p class="hero__lead reveal-hero">
+          Espresso de barra, cornetti recién horneados y pasta fresca de la mañana
+          a la noche. Entra cuando quieras, quédate lo que quieras.
+        </p>
+      </div>
+
+      <aside class="hero__dish reveal-hero">
+        <h2 class="hero__dish-title">Cornetto &amp; Cappuccino</h2>
+        <p class="hero__dish-text">Cornetto relleno de crema de pistacho, cappuccino con leche entera · $6.50</p>
+        <p class="hero__meta label">Tu ciudad &nbsp;◆&nbsp; Abierto a diario 7:00 – 20:00</p>
+      </aside>
+
+      <a href="#nosotros" class="hero__scroll" aria-label="Bajar">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="nosotros">
+      <div class="wrap">
+        <p class="label reveal">Sobre Café Roma</p>
+        <div class="about__head">
+          <h2 class="display">
+            <span class="line"><span>Un pedazo de Roma</span></span>
+            <span class="line"><span>en cada taza.</span></span>
+          </h2>
+          <div class="about__side">
+            <h3 class="subhead reveal">Espresso serio,<br />sobremesa sin prisa.</h3>
+            <p class="body reveal">
+              Una barra de mármol, una mesa larga y la máquina de espresso encendida
+              desde las siete. Recetas de la nonna, café tostado en casa y nada de
+              horarios para el desayuno.
+            </p>
+          </div>
+        </div>
+
+        <div class="about__gallery">
+          <figure class="about__fig about__fig--1 media-reveal">
+            <img src="assets/img/about-1.webp" alt="Mesas llenas y barra en Café Roma" loading="lazy" />
+          </figure>
+          <figure class="about__fig about__fig--2 media-reveal">
+            <img src="assets/img/about-2.webp" alt="Salón principal con luz natural" loading="lazy" />
+          </figure>
+          <figure class="about__fig about__fig--3 media-reveal">
+            <img src="assets/img/about-3.webp" alt="Terraza interior con plantas" loading="lazy" />
+          </figure>
+
+          <!-- Sticker: cafetera moka -->
+          <svg class="sticker sticker--moka" viewBox="0 0 160 190" aria-hidden="true">
+            <g class="steam" fill="none" stroke="#6A1B2A" stroke-width="4" stroke-linecap="round">
+              <path d="M66 30c-8-8 8-14 0-24" /><path d="M82 34c-8-8 8-14 0-24" /><path d="M98 30c-8-8 8-14 0-24" />
+            </g>
+            <path d="M52 52h60l-8 44H60Z" fill="#6A1B2A" />
+            <path d="M58 46h48l4 8H54Z" fill="#6A1B2A" />
+            <path d="M60 96h44l12 70H48Z" fill="#6A1B2A" />
+            <path d="M44 166h76v10H44Z" fill="#6A1B2A" />
+            <path d="M112 62c26 0 30 40 4 50" fill="none" stroke="#E6AEB9" stroke-width="10" stroke-linecap="round" />
+            <path d="M48 58 34 52" stroke="#6A1B2A" stroke-width="8" stroke-linecap="round" />
+            <path d="M64 120h36M60 140h44" stroke="#F2E9DC" stroke-width="4" stroke-linecap="round" opacity=".7" />
+            <path d="M70 66h18" stroke="#F2E9DC" stroke-width="4" stroke-linecap="round" opacity=".7" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu section" id="menu">
+      <div class="wrap">
+        <p class="label reveal">Menú</p>
+        <div class="split-head">
+          <h2 class="display">
+            <span class="line"><span>El mismo menú a</span></span>
+            <span class="line"><span>las 7 am y 7 pm.</span></span>
+          </h2>
+          <p class="body split-head__aside reveal">
+            Todo lo que ves aquí, desde que abrimos hasta que cerramos. Sin horario
+            de corte, sin recargo de brunch, sin juzgar.
+          </p>
+        </div>
+
+        <ul class="menu__grid">
+          <li class="dish" data-img="assets/img/t-0900.webp">
+            <div class="dish__row"><h3 class="dish__name">Cornetto al Pistacchio</h3><span class="dish__price">$3.80</span></div>
+            <div class="dish__row"><p class="dish__desc">Hojaldre de mantequilla, crema de pistacho de Bronte, azúcar glas.</p><span class="dish__tag label">Dolce</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/m-uova.webp">
+            <div class="dish__row"><h3 class="dish__name">Uova al Tegamino</h3><span class="dish__price">$8.50</span></div>
+            <div class="dish__row"><p class="dish__desc">Dos huevos a la sartén, pan de masa madre, aguacate, aceite de oliva.</p><span class="dish__tag label">Salato</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/t-1300.webp">
+            <div class="dish__row"><h3 class="dish__name">Carbonara Romana</h3><span class="dish__price">$13.00</span></div>
+            <div class="dish__row"><p class="dish__desc">Guanciale crocante, yema, pecorino romano, pimienta negra recién molida.</p><span class="dish__tag label">Pasta</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/m-penne.webp">
+            <div class="dish__row"><h3 class="dish__name">Penne all'Arrabbiata</h3><span class="dish__price">$11.00</span></div>
+            <div class="dish__row"><p class="dish__desc">Tomate San Marzano, ajo, peperoncino, perejil y un toque de picante.</p><span class="dish__tag label">Pasta</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/m-colazione.webp">
+            <div class="dish__row"><h3 class="dish__name">Colazione per Due</h3><span class="dish__price">$18.00</span></div>
+            <div class="dish__row"><p class="dish__desc">Huevos, fruta, yogurt con granola, pan tostado y dos cafés a elección.</p><span class="dish__tag label">Salato</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/t-1500.webp">
+            <div class="dish__row"><h3 class="dish__name">Tiramisù della Casa</h3><span class="dish__price">$6.50</span></div>
+            <div class="dish__row"><p class="dish__desc">Savoiardi mojados en espresso, mascarpone, cacao amargo. Se acaba temprano.</p><span class="dish__tag label">Dolce</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/t-0720.webp">
+            <div class="dish__row"><h3 class="dish__name">Espresso Romano</h3><span class="dish__price">$2.50</span></div>
+            <div class="dish__row"><p class="dish__desc">Miscela de la casa, corto e intenso, con su piel de limón al lado.</p><span class="dish__tag label">Caffè</span></div>
+          </li>
+          <li class="dish" data-img="assets/img/m-cappuccino.webp">
+            <div class="dish__row"><h3 class="dish__name">Cappuccino</h3><span class="dish__price">$3.50</span></div>
+            <div class="dish__row"><p class="dish__desc">Doble ristretto, leche entera texturizada, cacao si lo pides.</p><span class="dish__tag label">Caffè</span></div>
+          </li>
+        </ul>
+
+        <a href="#" class="btn btn--wine reveal js-menu">
+          <span class="btn__label" data-text="Ver el menú completo">Ver el menú completo</span>
+          <svg class="btn__arrow" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" /></svg>
+        </a>
+      </div>
+
+      <!-- Vista previa flotante del plato (desktop) -->
+      <div class="dish-preview" aria-hidden="true"><img alt="" /></div>
+    </section>
+
+    <!-- ============ COFFEE ============ -->
+    <section class="coffee section">
+      <div class="wrap coffee__wrap">
+        <figure class="coffee__media media-reveal">
+          <img src="assets/img/coffee.webp" alt="Cappuccino con latte art sobre plato blanco" loading="lazy" />
+        </figure>
+
+        <div class="coffee__card">
+          <div class="coffee__card-inner">
+            <p class="label reveal">Caffè · Miscela della casa</p>
+            <h2 class="display">
+              <span class="line"><span>Crema lenta.</span></span>
+              <span class="line"><span>Mesa larga.</span></span>
+            </h2>
+            <p class="body reveal">
+              Tostamos nuestro grano en pequeños lotes y lo dejamos reposar antes de
+              que toque el agua. Espresso de pie en la barra, moka para la mesa o un
+              shakerato bien frío. Hecho con la paciencia de un barista romano.
+            </p>
+            <div class="coffee__stats">
+              <div class="stat reveal"><p class="stat__num"><span class="js-countup" data-to="100">0</span>%</p><p class="stat__lbl">Arábica de altura</p></div>
+              <div class="stat reveal"><p class="stat__num"><span class="js-countup" data-to="25">0</span> s</p><p class="stat__lbl">Extracción por shot</p></div>
+              <div class="stat reveal"><p class="stat__num">7:00</p><p class="stat__lbl">Primer espresso, cada día</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sello giratorio -->
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="circle-path" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0" /></defs>
+            <text><textPath href="#circle-path">CAFFÈ · CORNETTI · PASTA · ROMA · </textPath></text>
+          </svg>
+          <svg class="stamp__o"><use href="#o-arch" /></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ONE DAY (scroll horizontal) ============ -->
+    <section class="day" id="un-dia">
+      <div class="wrap day__head">
+        <p class="label reveal">Un día en Café Roma</p>
+        <div class="split-head">
+          <h2 class="display">
+            <span class="line"><span>Son las 5 pm.</span></span>
+            <span class="line"><span>Pide el tiramisù.</span></span>
+          </h2>
+          <p class="body split-head__aside reveal">
+            De izquierda a derecha, de que abrimos a que cerramos. El menú no
+            cambia cuando cambia la hora.
+          </p>
+        </div>
+      </div>
+
+      <div class="day__pin">
+        <div class="day__track">
+          <figure class="moment moment--a"><div class="moment__img"><img src="assets/img/t-0700.webp" alt="" loading="lazy" /></div><figcaption><b>07:00</b> Abrimos la barra</figcaption></figure>
+          <figure class="moment moment--b"><div class="moment__img"><img src="assets/img/t-0720.webp" alt="" loading="lazy" /></div><figcaption><b>07:20</b> Primer espresso</figcaption></figure>
+          <figure class="moment moment--c"><div class="moment__img"><img src="assets/img/t-0900.webp" alt="" loading="lazy" /></div><figcaption><b>09:00</b> Cornetti calientes</figcaption></figure>
+          <figure class="moment moment--b"><div class="moment__img"><img src="assets/img/t-1030.webp" alt="" loading="lazy" /></div><figcaption><b>10:30</b> Segundo cappuccino</figcaption></figure>
+          <figure class="moment moment--a"><div class="moment__img"><img src="assets/img/t-1300.webp" alt="" loading="lazy" /></div><figcaption><b>13:00</b> Carbonara a la mesa</figcaption></figure>
+          <figure class="moment moment--b"><div class="moment__img"><img src="assets/img/t-1500.webp" alt="" loading="lazy" /></div><figcaption><b>15:00</b> Hora del tiramisù</figcaption></figure>
+          <figure class="moment moment--c"><div class="moment__img"><img src="assets/img/t-1700.webp" alt="" loading="lazy" /></div><figcaption><b>17:00</b> Algo frío</figcaption></figure>
+          <figure class="moment moment--b"><div class="moment__img"><img src="assets/img/t-1930.webp" alt="" loading="lazy" /></div><figcaption><b>19:30</b> Última llamada</figcaption></figure>
+        </div>
+        <div class="day__progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit section" id="visita">
+      <div class="wrap visit__wrap">
+        <div class="visit__info">
+          <p class="label reveal">Visítanos</p>
+          <h2 class="display">
+            <span class="line"><span>Ven con hambre.</span></span>
+            <span class="line"><span>Ven cuando sea.</span></span>
+          </h2>
+          <hr class="rule" />
+          <div class="visit__cols">
+            <div class="reveal">
+              <p class="label">Dónde</p>
+              <p class="body">Calle Principal 123<br />Tu ciudad, 00000</p>
+            </div>
+            <div class="reveal">
+              <p class="label">Cuándo</p>
+              <p class="body">Todos los días, 7:00 – 20:00<br />Cocina abierta hasta el cierre</p>
+            </div>
+            <div class="reveal">
+              <p class="label">Saluda</p>
+              <p class="body"><a class="ulink" href="mailto:hola@caferoma.com">hola@caferoma.com</a><br /><a class="ulink js-ig" href="#" target="_blank" rel="noopener">@caferoma</a></p>
+            </div>
+          </div>
+          <a href="#" class="btn btn--wine reveal js-maps" target="_blank" rel="noopener">
+            <span class="btn__label" data-text="Cómo llegar">Cómo llegar</span>
+            <svg class="btn__arrow" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" /></svg>
+          </a>
+        </div>
+
+        <div class="visit__media-wrap">
+          <figure class="visit__media media-reveal">
+            <img src="assets/img/visit.webp" alt="Terraza de Café Roma en la calle" loading="lazy" />
+          </figure>
+          <svg class="brush" viewBox="0 0 60 420" aria-hidden="true" preserveAspectRatio="none">
+            <path d="M30 6c14 40-10 70 6 120s-18 80-2 140 12 90-6 148" fill="none" stroke="#C6D97E" stroke-width="22" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <p class="footer__tag subhead reveal">Todavía sirviendo espresso.</p>
+        <div class="footer__cols">
+          <div>
+            <p class="label">Explora</p>
+            <a href="#menu" class="ulink">Menú</a>
+            <a href="#nosotros" class="ulink">Nosotros</a>
+            <a href="#visita" class="ulink">Visítanos</a>
+          </div>
+          <div>
+            <p class="label">Saluda</p>
+            <a href="#" class="ulink js-ig" target="_blank" rel="noopener">Instagram</a>
+            <a href="mailto:hola@caferoma.com" class="ulink">hola@caferoma.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__mark" aria-label="Café Roma">
+        <span class="footer__letter">R</span><span class="footer__letter footer__letter--o"><svg><use href="#o-arch" /></svg></span><span class="footer__letter">M</span><span class="footer__letter">A</span>
+      </div>
+
+      <div class="footer__bottom label">
+        <span>© <span class="js-year">2026</span> Café Roma. Espresso, cornetti y cucina romana.</span>
+        <span>Tu ciudad &nbsp;◆&nbsp; Abierto todos los días 7:00 – 20:00</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
